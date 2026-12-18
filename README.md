@@ -99,6 +99,7 @@ List of most things SAML
 - [SAML Tester](https://saml-tester.compile7.org/)
 
 ### Debugging
+* [SAMLPreflight](https://samlcheck.dkvv.click/)
 - [SAML Chrome Panel](https://chrome.google.com/webstore/detail/saml-chrome-panel/paijfdbeoenhembfhkhllainmocckace)
 - [SAML Debugger](https://rnd.feide.no/simplesaml/module.php/saml2debug/debug.php)
 - [SAML Tracer for Firefox](https://addons.mozilla.org/en-GB/firefox/addon/saml-tracer/)
