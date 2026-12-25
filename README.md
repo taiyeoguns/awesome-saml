@@ -103,6 +103,7 @@ List of most things SAML
 - [SAML Chrome Panel](https://chrome.google.com/webstore/detail/saml-chrome-panel/paijfdbeoenhembfhkhllainmocckace)
 - [SAML Debugger](https://rnd.feide.no/simplesaml/module.php/saml2debug/debug.php)
 - [SAML Tracer for Firefox](https://addons.mozilla.org/en-GB/firefox/addon/saml-tracer/)
+- [SAML Metadata Validator](https://avaloncompany.ai/tools/saml-metadata-validator/)
 
 
 ## Security
